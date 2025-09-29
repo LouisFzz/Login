@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" type="Text/Css"  href="Css/style.css"/>
+  <script type="text/javascript" src="Js/script.js"></script>
+  <link rel="icon" sizes="64x64" type="image/x-ico" href="Img/icon.ico">
+  <title>Login y Registro</title>
+
+</head>
+
+<body>
+  <div class="container">
+    <!-- Imagen de encabezado (reemplaza la ruta con la tuya) -->
+    <img src="tu_imagen.png" alt="Logo o portada" class="header-img">
+
+    <h2 id="form-title">Login</h2>
+
+    <!-- Formulario de Login -->
+    <div id="login-form">
+      <input type="text" id="login-user" placeholder="Usuario" required>
+      <input type="password" id="login-pass" placeholder="Contraseña" required>
+      <button onclick="login()">Entrar</button>
+    </div>
+
+    <!-- Formulario de Registro -->
+    <div id="register-form" style="display:none;">
+      <input type="text" id="reg-user" placeholder="Nuevo Usuario" required>
+      <input type="password" id="reg-pass" placeholder="Nueva Contraseña" required>
+      <button onclick="registrar()">Registrar</button>
+    </div>
+
+    <!-- Enlace de alternar -->
+    <div class="toggle">
+      <span id="toggle-text">¿No tienes cuenta? </span>
+      <a onclick="toggleForm()">Regístrate aquí</a>
+    </div>
+
+    <!-- Mensajes -->
+    <div id="mensaje"></div>
+  </div>
+
+  
+</body>
+</html>
